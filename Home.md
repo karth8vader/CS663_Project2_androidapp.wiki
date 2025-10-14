@@ -16,6 +16,8 @@ Personal trainers are costly and not always accessible.
 
 By using **lightweight, on-device pose estimation**, this system aims to serve as a **virtual fitness assistant**, capable of detecting form deviations and suggesting real-time corrections.
 
+![Alt text](https://kemtai.com/wp-content/uploads/2022/12/65603fig.png)
+
 🔗 **Reference:** [The Complete Guide to Human Pose Estimation](https://kemtai.com/blog/the-complete-guide-to-human-pose-estimation/)
 
 ---

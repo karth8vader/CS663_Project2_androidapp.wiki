@@ -135,6 +135,7 @@ def knee_angle(hip, knee, ankle):
     cos_angle = np.dot(v1, v2) / (np.linalg.norm(v1) * np.linalg.norm(v2))
     angle = np.degrees(np.arccos(cos_angle))
     return angle
+```
 ---
 ## 📱 Section : GUI Interface
 
